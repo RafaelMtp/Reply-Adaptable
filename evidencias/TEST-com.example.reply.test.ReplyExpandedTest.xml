@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.reply.test.ReplyExpandedTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-25T13:29:45" hostname="9f421b97e465" time="0.759">
+  <properties/>
+  <testcase name="navigationAndPanels" classname="com.example.reply.test.ReplyExpandedTest" time="0.154"/>
+  <testcase name="resizeKeepsSelection" classname="com.example.reply.test.ReplyExpandedTest" time="0.354"/>
+  <testcase name="restoresSelection" classname="com.example.reply.test.ReplyExpandedTest" time="0.251"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

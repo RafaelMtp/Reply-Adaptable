@@ -1,0 +1,47 @@
+/workspace/scratch/266f28b94140/adaptive_practice/Reply/app/src/main/AndroidManifest.xml:33: Warning: Redundant label can be removed [RedundantLabel]
+            android:label="@string/app_name"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "RedundantLabel":
+   When an activity does not have a label attribute, it will use the one from
+   the application tag. Since the application has already specified the same
+   label, the label on this activity can be omitted.
+
+/workspace/scratch/266f28b94140/adaptive_practice/Reply/app/src/main/res/values/strings.xml:102: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+        Here are some great shots from my trip...
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/266f28b94140/adaptive_practice/Reply/app/src/main/res/values/strings.xml:108: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+        Hi friends,\n\nI was at the grocery store on Sunday night.. when I ran into Genie Williams!
+        ^
+/workspace/scratch/266f28b94140/adaptive_practice/Reply/app/src/main/res/values/strings.xml:119: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+        Thought we might be able to go over some details about our upcoming vacation.\n\nI\'ve been
+        ^
+
+   Explanation for issues of type "TypographyEllipsis":
+   You can replace the string "..." with a dedicated ellipsis character,
+   ellipsis character (u2026, &#8230;). This can help make the text more
+   readable.
+
+   https://en.wikipedia.org/wiki/Ellipsis
+
+/workspace/scratch/266f28b94140/adaptive_practice/Reply/app/src/main/res/drawable/avatar_0.jpg: Warning: Found bitmap drawable res/drawable/avatar_0.jpg in densityless folder [IconLocation]
+/workspace/scratch/266f28b94140/adaptive_practice/Reply/app/src/main/res/drawable/avatar_1.jpg: Warning: Found bitmap drawable res/drawable/avatar_1.jpg in densityless folder [IconLocation]
+/workspace/scratch/266f28b94140/adaptive_practice/Reply/app/src/main/res/drawable/avatar_2.jpg: Warning: Found bitmap drawable res/drawable/avatar_2.jpg in densityless folder [IconLocation]
+/workspace/scratch/266f28b94140/adaptive_practice/Reply/app/src/main/res/drawable/avatar_3.jpg: Warning: Found bitmap drawable res/drawable/avatar_3.jpg in densityless folder [IconLocation]
+/workspace/scratch/266f28b94140/adaptive_practice/Reply/app/src/main/res/drawable/avatar_4.jpg: Warning: Found bitmap drawable res/drawable/avatar_4.jpg in densityless folder [IconLocation]
+/workspace/scratch/266f28b94140/adaptive_practice/Reply/app/src/main/res/drawable/avatar_5.jpg: Warning: Found bitmap drawable res/drawable/avatar_5.jpg in densityless folder [IconLocation]
+/workspace/scratch/266f28b94140/adaptive_practice/Reply/app/src/main/res/drawable/avatar_6.jpg: Warning: Found bitmap drawable res/drawable/avatar_6.jpg in densityless folder [IconLocation]
+/workspace/scratch/266f28b94140/adaptive_practice/Reply/app/src/main/res/drawable/avatar_7.jpg: Warning: Found bitmap drawable res/drawable/avatar_7.jpg in densityless folder [IconLocation]
+/workspace/scratch/266f28b94140/adaptive_practice/Reply/app/src/main/res/drawable/avatar_8.jpg: Warning: Found bitmap drawable res/drawable/avatar_8.jpg in densityless folder [IconLocation]
+/workspace/scratch/266f28b94140/adaptive_practice/Reply/app/src/main/res/drawable/avatar_express.png: Warning: Found bitmap drawable res/drawable/avatar_express.png in densityless folder [IconLocation]
+
+   Explanation for issues of type "IconLocation":
+   The res/drawable folder is intended for density-independent graphics such
+   as shapes defined in XML. For bitmaps, move it to drawable-mdpi and
+   consider providing higher and lower resolution versions in drawable-ldpi,
+   drawable-hdpi and drawable-xhdpi. If the icon really is density independent
+   (for example a solid color) you can place it in drawable-nodpi.
+
+   https://developer.android.com/guide/practices/screens_support.html
+
+0 errors, 14 warnings

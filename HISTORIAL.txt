@@ -1,0 +1,5 @@
+Historial de implementación. El registro completo se consulta con git log.
+
+8c33dac | 2026-11-25 | Codex | Agregar pruebas de navegacion, restauracion y cambio de ancho
+0c5816b | 2026-11-25 | Codex | Adaptar Reply a lista y detalle con vistas previas para tres anchos
+aab5b01 | 2024-05-07 | Android Dev | Merge pull request #93 from google-developer-training/nav-update-e2e
